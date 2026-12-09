@@ -53,9 +53,12 @@ fetch("../../data/products.json")
                     </div>
 
                     <!-- Add to Cart -->
-                    <div class="card-add w-full h-[40px] mt-auto shrink-0 rounded-[30px] bg-[#FFD812] text-center leading-[35px] hover:brightness-95 hover:cursor-pointer transition-all duration-[30ms]">
+                    <button
+                        class="card-add w-full h-[40px] mt-auto shrink-0 rounded-[30px] bg-[#FFD812] text-center leading-[35px] hover:brightness-95 hover:cursor-pointer transition-all duration-[30ms]"
+                        onclick="add(this)"
+                    >
                         Add to Cart
-                    </div>
+                    </button>
 
                 </div>
             `;
@@ -66,3 +69,25 @@ fetch("../../data/products.json")
     .catch(error => {
         console.error("Error loading products:", error);
     });
+
+
+let productsSelected = [];
+
+function add(button) {
+
+    let card = button.closest(".card");
+
+    let itemName = card.querySelector(".card-name").innerText;
+    let itemPrice = card.querySelector(".card-price").innerText;
+    let itemQuantity = card.querySelector(".card-quantity select").value;
+
+    productsSelected.push({
+        name: itemName,
+        price: itemPrice,
+        quantity: Number(itemQuantity)
+    });
+
+    document.querySelector(".itemCount").innerHTML = productsSelected.length;
+
+    console.log(productsSelected);
+}
