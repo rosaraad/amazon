@@ -1,5 +1,4 @@
-
-fetch("../../data/products.json")
+fetch("./data/products.json")
     .then(response => response.json())
     .then(data => {
 
@@ -47,8 +46,8 @@ fetch("../../data/products.json")
                     <div class="card-quantity w-full h-[35px] mt-[10px] shrink-0">
                         <select class="border border-black rounded-lg w-fit h-fit p-1 bg-white">
                             ${Array.from({ length: 10 }, (_, i) =>
-                                `<option value="${i + 1}">${i + 1}</option>`
-                            ).join("")}
+                `<option value="${i + 1}">${i + 1}</option>`
+            ).join("")}
                         </select>
                     </div>
 

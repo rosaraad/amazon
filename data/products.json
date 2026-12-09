@@ -3,7 +3,7 @@
         {
             "id": 1,
             "name": "Black and Gray Athletic Cotton Socks - 6 Pairs",
-            "image": "../src/images/athletic-cotton-socks-6-pairs.png",
+            "image": "src/images/athletic-cotton-socks-6-pairs.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -14,7 +14,7 @@
         {
             "id": 2,
             "name": "Intermediate Size Basketball",
-            "image": "../src/images/intermediate-composite-basketbal.png",
+            "image": "src/images/intermediate-composite-basketbal.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4,
@@ -25,7 +25,7 @@
         {
             "id": 3,
             "name": "Adults Plain Cotton T-Shirt - 2 Pack",
-            "image": "../src/images/adults-plain-cotton-tshirt-2-pac.png",
+            "image": "src/images/adults-plain-cotton-tshirt-2-pac.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -36,7 +36,7 @@
         {
             "id": 4,
             "name": "2 Slot Toaster - Black",
-            "image": "../src/images/black-2-slot-toaster.png",
+            "image": "src/images/black-2-slot-toaster.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 5,
@@ -47,7 +47,7 @@
         {
             "id": 5,
             "name": "6 Piece White Dinner Plate Set",
-            "image": "../src/images/6-piece-white-dinner-plate-set.png",
+            "image": "src/images/6-piece-white-dinner-plate-set.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4,
@@ -58,7 +58,7 @@
         {
             "id": 6,
             "name": "6-Piece Nonstick, Carbon Steel Oven Bakeware Baking Set",
-            "image": "../src/images/6-piece-non-stick-baking-set.png",
+            "image": "src/images/6-piece-non-stick-baking-set.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -69,19 +69,18 @@
         {
             "id": 7,
             "name": "Plain Hooded Fleece Sweatshirt",
-            "image": "../src/images/plain-hooded-fleece-sweatshirt-y.png",
+            "image": "src/images/plain-hooded-fleece-sweatshirt-y.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
                 "count": 317
             },
             "price": 24.00
-
         },
         {
             "id": 8,
             "name": "Luxury Towel Set - Graphite Gray",
-            "image": "../src/images/luxury-tower-set-6-piece.png",
+            "image": "src/images/luxury-tower-set-6-piece.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -92,7 +91,7 @@
         {
             "id": 9,
             "name": "Liquid Laundry Detergent, 110 Loads, 82.5 Fl Oz",
-            "image": "../src/images/liquid-laundry-detergent-plain.png",
+            "image": "src/images/liquid-laundry-detergent-plain.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -103,7 +102,7 @@
         {
             "id": 10,
             "name": "Waterproof Knit Athletic Sneakers - Gray",
-            "image": "../src/images/knit-athletic-sneakers-gray.png",
+            "image": "src/images/knit-athletic-sneakers-gray.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4,
@@ -114,7 +113,7 @@
         {
             "id": 11,
             "name": "Women's Chiffon Beachwear Cover Up - Black",
-            "image": "../src/images/women-chiffon-beachwear-coverup.png",
+            "image": "src/images/women-chiffon-beachwear-coverup.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -125,7 +124,7 @@
         {
             "id": 12,
             "name": "Round Sunglasses",
-            "image": "../src/images/round-sunglasses-black.png",
+            "image": "src/images/round-sunglasses-black.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -133,10 +132,10 @@
             },
             "price": 15.60
         },
-                {
+        {
             "id": 13,
             "name": "Women's Two Strap Buckle Sandals - Tan",
-            "image": "../src/images/women-beach-sandals.png",
+            "image": "src/images/women-beach-sandals.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -144,22 +143,21 @@
             },
             "price": 24.99
         },
-                {
+        {
             "id": 14,
             "name": "Blackout Curtains Set 4-Pack - Beige",
-            "image": "../src/images/blackout-curtain-set-beige.png",
+            "image": "src/images/blackout-curtain-set-beige.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
                 "count": 232
             },
             "price": 45.99
-
         },
-                {
+        {
             "id": 15,
             "name": "Men's Slim-Fit Summer Shorts",
-            "image": "../src/images/men-slim-fit-summer-shorts-gray.png",
+            "image": "src/images/men-slim-fit-summer-shorts-gray.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4,
@@ -167,10 +165,10 @@
             },
             "price": 16.99
         },
-                {
+        {
             "id": 16,
             "name": "Electric Glass and Steel Hot Tea Water Kettle - 1.7-Liter",
-            "image": "../src/images/electric-glass-and-steel-hot-wat.png",
+            "image": "src/images/electric-glass-and-steel-hot-wat.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -178,10 +176,10 @@
             },
             "price": 30.74
         },
-                {
+        {
             "id": 17,
             "name": "Ultra Soft Tissue 2-Ply - 18 Box",
-            "image": "../src/images/facial-tissue-2-ply-18-boxes.png",
+            "image": "src/images/facial-tissue-2-ply-18-boxes.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4,
@@ -189,10 +187,10 @@
             },
             "price": 23.74
         },
-                {
+        {
             "id": 18,
             "name": "Straw Lifeguard Sun Hat",
-            "image": "../src/images/straw-sunhat.png",
+            "image": "src/images/straw-sunhat.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -200,10 +198,10 @@
             },
             "price": 22.00
         },
-                {
+        {
             "id": 19,
             "name": "Sterling Silver Sky Flower Stud Earrings",
-            "image": "../src/images/sky-flower-stud-earrings.png",
+            "image": "src/images/sky-flower-stud-earrings.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -211,10 +209,10 @@
             },
             "price": 17.99
         },
-                {
+        {
             "id": 20,
             "name": "Women's Stretch Popover Hoodie",
-            "image": "../src/images/women-stretch-popover-hoodie-bla.png",
+            "image": "src/images/women-stretch-popover-hoodie-bla.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -222,10 +220,10 @@
             },
             "price": 13.74
         },
-         {
+        {
             "id": 21,
             "name": "Bathroom Bath Rug Mat 20 x 31 Inch - Grey",
-            "image": "../src/images/bathroom-rug.png",
+            "image": "src/images/bathroom-rug.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -233,10 +231,10 @@
             },
             "price": 12.50
         },
-                {
+        {
             "id": 22,
             "name": "Women's Knit Ballet Flat",
-            "image": "../src/images/women-knit-ballet-flat-black.png",
+            "image": "src/images/women-knit-ballet-flat-black.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -244,10 +242,10 @@
             },
             "price": 26.40
         },
-         {
+        {
             "id": 23,
             "name": "Men's Regular-Fit Quick-Dry Golf Polo Shirt",
-            "image": "../src/images/men-golf-polo-t-shirt-blue.png",
+            "image": "src/images/men-golf-polo-t-shirt-blue.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
@@ -255,10 +253,10 @@
             },
             "price": 15.99
         },
-                {
+        {
             "id": 24,
             "name": "Trash Can with Foot Pedal - Brushed Stainless Steel",
-            "image": "../src/images/trash-can-with-foot-pedal-50-lit.png",
+            "image": "src/images/trash-can-with-foot-pedal-50-lit.png",
             "ratingImage": "src/images/rating-45.png",
             "rating": {
                 "stars": 4.5,
